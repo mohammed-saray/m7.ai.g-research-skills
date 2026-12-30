@@ -46,6 +46,10 @@ def repo_files(root):
         parent = Path(directory)
         for name in dirs[:]:
             child = parent / name
+            if child == root / "modules/sources" and not is_link(child):
+                # Source trees are separately pinned and checked by tools/hub.py.
+                dirs.remove(name)
+                continue
             if name in SKIP_DIRS or is_link(child):
                 dirs.remove(name)
                 if name not in SKIP_DIRS:

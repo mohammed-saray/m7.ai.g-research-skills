@@ -4,6 +4,10 @@ An original, portable library of Agent Skills and collaboration guides by Mohamm
 
 For AI agents, start with [portable hub instructions](AGENTS.md). Start with the [usage guide](docs/USAGE.md). Adapted skills are 0.1.0-untested; no activation or platform test has been run on them.
 
+## Integrated projects
+
+The [integrated module registry](modules/README.md) connects 13 original pinned projects and four native agent skills to the hub. They are actual Git submodules, not duplicate repositories or automatic installs. Use `python -I -B tools/hub.py list` and `python -I -B tools/hub.py verify`.
+
 ## Skill catalog
 - [system-design-engineer](skills/system-design-engineer/SKILL.md) — 0.1.0
 - [system-design-review](skills/system-design-review/SKILL.md) — 0.1.0

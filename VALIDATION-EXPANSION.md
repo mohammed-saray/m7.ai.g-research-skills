@@ -16,3 +16,16 @@
 ## ASNA independent Windows check
 - Original Claude Code candidate: Python 3.13.17, validator clean, 23/23 unit tests passed.
 - Added portable hub instructions and out-of-root path protections; hardened validator clean, 25 tests passed, 1 symlink fixture skipped because Windows did not permit creating it. Runtime skill activation and other platform/account installs remain unverified. External source links remain references only.
+
+## Integrated module check, 2026-12-30
+- All 13 pinned public MIT repositories initialized on Windows; exact commit and four native skill paths verified. No upstream code invoked.
+- Hub validator clean; 34 unit fixtures: 33 passed, 1 Windows symlink creation skipped; no real model activation or cross-account installation asserted.
+
+## Module verification hardening, 2026-12-30
+- Linux, Python 3.13, Git 2.43: 68 unit tests passed, 0 skipped; validator clean; `hub.py verify` reported 13 pins, all pin-only (no upstream source initialized here).
+- Local throwaway repositories: a real submodule checkout with `core.autocrlf=true` and a linked worktree verified; an edited skill file was rejected.
+- Not run: these rules against the 13 real upstream checkouts, anything on Windows, a real junction, or any host activation.
+
+### Independent Windows verification of hardening
+- Python 3.13.17: 13/13 real initialized module checkouts matched the pinned trees (0 pin-only); static validator clean.
+- 68 fixture tests: 62 passed, 6 skipped because symlink creation was not permitted. A fixture incorrectly removed an already-absent directory after a skipped subtest; fixed only its setup and reran. No actual Windows symlink/junction test or model activation is asserted.

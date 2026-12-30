@@ -16,3 +16,7 @@
 ## ASNA independent Windows check
 - Original Claude Code candidate: Python 3.13.17, validator clean, 23/23 unit tests passed.
 - Added portable hub instructions and out-of-root path protections; hardened validator clean, 25 tests passed, 1 symlink fixture skipped because Windows did not permit creating it. Runtime skill activation and other platform/account installs remain unverified. External source links remain references only.
+
+## Integrated module check, 2026-12-30
+- All 13 pinned public MIT repositories initialized on Windows; exact commit and four native skill paths verified. No upstream code invoked.
+- Hub validator clean; 34 unit fixtures: 33 passed, 1 Windows symlink creation skipped; no real model activation or cross-account installation asserted.

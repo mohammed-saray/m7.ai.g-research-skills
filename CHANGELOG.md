@@ -1,5 +1,10 @@
 # Changelog
 
+## Module integration (2026-12-30)
+- Add 13 pinned original projects as Git submodules, including four native skill files.
+- Add offline module list/show/verify CLI, registry, safe usage examples and fixture tests.
+- Separate hub static validation from upstream module source trees; no automatic install, execution or runtime activation claims.
+
 ## Unreleased: review candidate (2026-12-30)
 - 18 adapted skills: added "Not for" boundaries that name exact skill ids, to reduce overlapping triggers.
 - Their versions change from 1.0.0-public to 0.1.0-untested in catalog, README and skill headers. The earlier labels overstated testing; source editions remain noted in headers as provenance.

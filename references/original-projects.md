@@ -1,6 +1,6 @@
 # Original public projects by Mohammed Al-Saray
 
-Verified public main README and MIT LICENSE, December 30, 2026. Link-only: each repository remains canonical and keeps its own license, version and permissions. No installs or execution are implied.
+Verified public main README and MIT LICENSE, December 30, 2026. The [integrated modules](../modules/README.md) point to pinned Git submodules; each upstream repository remains canonical and keeps its own license, version and permissions. No installs or execution are implied.
 
 ## Orchestration and prompts
 - [ai-handoff](https://github.com/mohammed-saray/ai-handoff) — Cross-model task handoffs with explicit scope.

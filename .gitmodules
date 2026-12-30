@@ -1,0 +1,39 @@
+[submodule "ai-handoff"]
+	path = modules/sources/ai-handoff
+	url = https://github.com/mohammed-saray/ai-handoff.git
+[submodule "reelvet"]
+	path = modules/sources/reelvet
+	url = https://github.com/mohammed-saray/reelvet.git
+[submodule "codex-desktop-bridge"]
+	path = modules/sources/codex-desktop-bridge
+	url = https://github.com/mohammed-saray/codex-desktop-bridge.git
+[submodule "context-diet"]
+	path = modules/sources/context-diet
+	url = https://github.com/mohammed-saray/context-diet.git
+[submodule "burnrate"]
+	path = modules/sources/burnrate
+	url = https://github.com/mohammed-saray/burnrate.git
+[submodule "ai-error-decoder"]
+	path = modules/sources/ai-error-decoder
+	url = https://github.com/mohammed-saray/ai-error-decoder.git
+[submodule "ratelimit-retry"]
+	path = modules/sources/ratelimit-retry
+	url = https://github.com/mohammed-saray/ratelimit-retry.git
+[submodule "chat-export-md"]
+	path = modules/sources/chat-export-md
+	url = https://github.com/mohammed-saray/chat-export-md.git
+[submodule "mcp-token-audit"]
+	path = modules/sources/mcp-token-audit
+	url = https://github.com/mohammed-saray/mcp-token-audit.git
+[submodule "logslim"]
+	path = modules/sources/logslim
+	url = https://github.com/mohammed-saray/logslim.git
+[submodule "chunkwise"]
+	path = modules/sources/chunkwise
+	url = https://github.com/mohammed-saray/chunkwise.git
+[submodule "ai-prompt-engineering-hub"]
+	path = modules/sources/ai-prompt-engineering-hub
+	url = https://github.com/mohammed-saray/ai-prompt-engineering-hub.git
+[submodule "claude-first-ai-command-center"]
+	path = modules/sources/claude-first-ai-command-center
+	url = https://github.com/mohammed-saray/claude-first-ai-command-center.git

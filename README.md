@@ -1,19 +1,33 @@
-# ASNA Research Skills
+# M7 AI.G Research Skills
 
-Four lightweight, instruction-only Agent Skills for practical software system design and motion production. Created for Mohammed Al-Saray (M7 AI.G), inspired by cross-model research and review. No executable scripts, automatic grants, private research chats, or media are bundled.
+An original, portable library of Agent Skills and collaboration guides by Mohammed Al-Saray (M7 AI.G), with ASNA as the workflow coordination method. Existing release v0.1.0 includes the four reviewed research skills. This expansion is a review candidate, not a claim of installation or platform testing.
 
-| Skill | Purpose |
-|---|---|
-| system-design-engineer | Architecture decisions for websites, apps, games and services |
-| system-design-review | Evidence-based independent architectural review |
-| motion-graphics-director | Story, timing, staging, typography and continuity |
-| ai-motion-production | ChatCut, hybrid production, budgets and safe model/tool handoffs |
+## Skill catalog
+- [system-design-engineer](skills/system-design-engineer/SKILL.md) — 0.1.0
+- [system-design-review](skills/system-design-review/SKILL.md) — 0.1.0
+- [motion-graphics-director](skills/motion-graphics-director/SKILL.md) — 0.1.0
+- [ai-motion-production](skills/ai-motion-production/SKILL.md) — 0.1.0
+- [m7-ai-visual-production](skills/m7-ai-visual-production/SKILL.md) — 1.0.0-public
+- [m7-editing-fundamentals](skills/m7-editing-fundamentals/SKILL.md) — 1.0.0-public
+- [dotted-trace-worksheet](skills/dotted-trace-worksheet/SKILL.md) — 1.0.0-public
+- [m7-character-continuity](skills/m7-character-continuity/SKILL.md) — 1.0.0-public
+- [prompt-engineer](skills/prompt-engineer/SKILL.md) — 1.0.0-public
+- [visual-design-assistant](skills/visual-design-assistant/SKILL.md) — 1.0.0-public
+- [existing-tools-audit](skills/existing-tools-audit/SKILL.md) — 1.0.0-public
+- [visual-design-handoff](skills/visual-design-handoff/SKILL.md) — 1.0.0-public
+- [short-video-preproduction](skills/short-video-preproduction/SKILL.md) — 1.0.0-public
+- [interactive-coding-lesson](skills/interactive-coding-lesson/SKILL.md) — 1.0.0-public
+- [guided-learning](skills/guided-learning/SKILL.md) — 1.0.0-public
+- [multi-agent-workflow](skills/multi-agent-workflow/SKILL.md) — 1.0.0-public
+- [github-web-qa](skills/github-web-qa/SKILL.md) — 1.0.0-public
+- [ai-command-finder](skills/ai-command-finder/SKILL.md) — 1.0.0-public
+- [terminal-first-workflow](skills/terminal-first-workflow/SKILL.md) — 1.0.0-public
+- [github-antigravity-release](skills/github-antigravity-release/SKILL.md) — 1.0.0-public
+- [m7-instagram-publishing](skills/m7-instagram-publishing/SKILL.md) — 1.0.0-public
+- [m7-publishing-coach](skills/m7-publishing-coach/SKILL.md) — 1.0.0-public
+See [catalog.json](catalog.json), [workflows](workflows/), [platform adapters](platforms/README.md), and [original public projects](references/original-projects.md). Third-party integrations are [reference-only](references/external-integrations.md).
 
-Read the relevant skill's SKILL.md, and only its needed supporting references. The skills complement existing tool-specific guidance; they do not supply integrations or permission. See [source register](SOURCES.md) and [evaluation fixtures](QA.md).
+## Install responsibly
+Use a platform's documented installation mechanism; load only the applicable skill. Preserve an existing version; verify discovery and behavior. Skill content grants no access, permission, publication authorization or billing authority. Original text is MIT; external code, assets and linked tools retain their own licenses.
 
-## Installation
-Use an environment's documented Agent Skills installation mechanism. Copy each individual skill directory (including references) to its supported skill root, or bundle it as an individual ZIP where supported. Check for a same-name skill before copying; don't overwrite existing skills. Verify actual discovery and behavior in the target surface. ChatGPT, Codex, Claude Code/Claude and Antigravity may have distinct installation and discovery surfaces; consult current official docs, never infer success from copying files.
-
-Official format: https://agentskills.io/specification. Codex: https://learn.chatgpt.com/docs/build-skills. Claude Code: https://code.claude.com/docs/en/skills. Antigravity: https://antigravity.google/docs/skills/. ChatGPT: https://help.openai.com/en/articles/20001066-skills-in-chatgpt.
-
-MIT for original repository text only; linked tools and third-party assets retain their own licenses.
+The four existing skills retain their original content and reference files. Adapted earlier skills remove private context, account-specific details and stale assumptions. See [expansion validation](VALIDATION-EXPANSION.md) for what has and has not been verified.

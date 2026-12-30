@@ -1,0 +1,17 @@
+---
+name: motion-graphics-director
+description: Use when designing motion timing, visual hierarchy, kinetic typography, storyboard or animated explainer composition. Not for single still-image edits, simple facts, routine UI micro-interactions, or multi-tool execution orchestration.
+---
+
+# Motion graphics director
+
+Motion makes information readable and the viewer's eye move with intention. Preserve the requested brand, source assets, and truthful demonstrations; do not imitate protected music or invent UI evidence.
+
+1. Set objective, audience, platform, duration, aspect and output/approval boundaries. Inspect references for framing, rhythm, visual hierarchy, colors and motion grammar; distinguish style from material to copy. Use authorized assets and the actual logo; verify reference rights and current delivery constraints.
+2. Build a beat sheet: time/frame range, narrative purpose, visual source, focal element, composition, motion (position/scale/opacity, rotation only when helpful), easing and action, transition, sound cue if desired, and acceptance check. Use real app capture for evidence; use deterministic overlays for precise numbers, Arabic text, diagrams and brand marks. Prefer cuts motivated by action over random effects. Use visual identity and transitions to support the narrative.
+3. Set motion tokens and pacing according to distance, size, intent and medium. Use anticipation, smooth acceleration/deceleration, follow-through, layering and hold frames where useful. Avoid conflicting focal motion, illegible speed and unrequested overlays; preserve consistent direction and scale.
+4. Arabic/BiDi: shape text with appropriate fonts and layout; keep connected glyphs and diacritics intact, segment by words/runs, not arbitrary characters or letter tracking; use LTR isolates for code expressions (e.g. HTML bdi dir=ltr or Unicode LRI/PDI), and check mixed punctuation at actual phone size. Verify rendered frames, not input text; for FFmpeg/After Effects, confirm actual build and text-shaping capabilities. WebVTT is a caption format, not proof of burn-in shaping. Keep captions editable when possible. Safe areas vary by platform; inspect current overlays, not a fixed universal margin. For web animation, respect reduced motion; verify applicable accessibility requirements.
+5. Make a textual shot list before execution; produce a visual preview only if authorized. Select tools based on actual project: ChatCut for montage/agent-assisted editing; Remotion/HyperFrames/GSAP for exact reusable motion; Blender/After Effects when 3D or compositing demands it; Flow for approved organic shots. Prefer existing skills when available (emil-design-eng and improve-animations for UI-specific motion, Remotion/HyperFrames for rendering, ChatCut for editing, Cinetic or existing M7 production presets where selected). Own creative direction, not their renderer-specific workflows. Do not generate or export without scope and authorization.
+6. Verify readability, continuity, durations/frame counts, crop/safe areas, sync and levels, artifact/codec settings; mute-playback test for video whose concept must be understandable silently. For seamless loops, verify endpoint state and derivative continuity; do not duplicate endpoint frame. Keep source and editable project, report exactly what was checked.
+
+See [shot and timeline reference](references/shot-plan.md). Audio follows the actual scene and authorized assets; do not source or recreate a protected track.

@@ -25,3 +25,7 @@
 - Linux, Python 3.13, Git 2.43: 68 unit tests passed, 0 skipped; validator clean; `hub.py verify` reported 13 pins, all pin-only (no upstream source initialized here).
 - Local throwaway repositories: a real submodule checkout with `core.autocrlf=true` and a linked worktree verified; an edited skill file was rejected.
 - Not run: these rules against the 13 real upstream checkouts, anything on Windows, a real junction, or any host activation.
+
+### Independent Windows verification of hardening
+- Python 3.13.17: 13/13 real initialized module checkouts matched the pinned trees (0 pin-only); static validator clean.
+- 68 fixture tests: 62 passed, 6 skipped because symlink creation was not permitted. A fixture incorrectly removed an already-absent directory after a skipped subtest; fixed only its setup and reran. No actual Windows symlink/junction test or model activation is asserted.

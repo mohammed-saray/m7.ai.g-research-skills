@@ -350,7 +350,7 @@ class VerifyLayoutTests(VerifyFixture):
                 path = self.root / "modules/sources/ai-handoff"
                 if path.is_symlink():
                     path.unlink()
-                else:
+                elif path.exists():
                     path.rmdir()
                 link_or_skip(self, path, target)
                 self.assert_rejected("linked or outside")

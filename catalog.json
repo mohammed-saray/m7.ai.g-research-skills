@@ -43,7 +43,7 @@
     {
       "name": "m7-ai-visual-production",
       "path": "skills/m7-ai-visual-production/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -52,7 +52,7 @@
     {
       "name": "m7-editing-fundamentals",
       "path": "skills/m7-editing-fundamentals/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -61,7 +61,7 @@
     {
       "name": "dotted-trace-worksheet",
       "path": "skills/dotted-trace-worksheet/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -70,7 +70,7 @@
     {
       "name": "m7-character-continuity",
       "path": "skills/m7-character-continuity/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -79,7 +79,7 @@
     {
       "name": "prompt-engineer",
       "path": "skills/prompt-engineer/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -88,7 +88,7 @@
     {
       "name": "visual-design-assistant",
       "path": "skills/visual-design-assistant/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -97,7 +97,7 @@
     {
       "name": "existing-tools-audit",
       "path": "skills/existing-tools-audit/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -106,7 +106,7 @@
     {
       "name": "visual-design-handoff",
       "path": "skills/visual-design-handoff/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -115,7 +115,7 @@
     {
       "name": "short-video-preproduction",
       "path": "skills/short-video-preproduction/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -124,7 +124,7 @@
     {
       "name": "interactive-coding-lesson",
       "path": "skills/interactive-coding-lesson/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -133,7 +133,7 @@
     {
       "name": "guided-learning",
       "path": "skills/guided-learning/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -142,7 +142,7 @@
     {
       "name": "multi-agent-workflow",
       "path": "skills/multi-agent-workflow/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -151,7 +151,7 @@
     {
       "name": "github-web-qa",
       "path": "skills/github-web-qa/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -160,7 +160,7 @@
     {
       "name": "ai-command-finder",
       "path": "skills/ai-command-finder/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -169,7 +169,7 @@
     {
       "name": "terminal-first-workflow",
       "path": "skills/terminal-first-workflow/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -178,7 +178,7 @@
     {
       "name": "github-antigravity-release",
       "path": "skills/github-antigravity-release/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -187,7 +187,7 @@
     {
       "name": "m7-instagram-publishing",
       "path": "skills/m7-instagram-publishing/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",
@@ -196,7 +196,7 @@
     {
       "name": "m7-publishing-coach",
       "path": "skills/m7-publishing-coach/SKILL.md",
-      "version": "1.0.0-public",
+      "version": "0.1.0-untested",
       "type": "original-adapted",
       "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
       "license": "MIT",

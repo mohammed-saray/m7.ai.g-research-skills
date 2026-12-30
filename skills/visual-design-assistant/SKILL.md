@@ -1,14 +1,16 @@
 ---
 name: visual-design-assistant
-description: Before designing a visual artifact or implementing visible software, clarify only the decisions that change the result, then propose a preview and preserve the approved visual brief.
+description: Use before making a visual artifact or visible interface whose direction is still undecided and has no reference to analyze, to agree a short visual brief and preview. Not for analyzing supplied reference screenshots or clips (use visual-design-handoff), M7 asset generation (use m7-ai-visual-production), animation timing design (use motion-graphics-director) or backend work with no visible change.
 ---
 
 # مساعد المصمّم | الرؤية البصرية
 
-الإصدار 1.0 | 2026-12-03 | مكتبة مهارات ASNA
+الإصدار 0.1.0-untested (غير مُختبَر) · الأصل: الإصدار 1.0، 2026-12-03، مكتبة مهارات ASNA
 
 ## متى تستخدمها
 لأي ناتج يُشاهد: صورة، مشهد فيديو، موشن، ملصق، عرض، لوحة بيانات، واجهة موقع أو تطبيق أو لعبة. لا تفرضها على إصلاح خلفي أو معالجة بيانات ما تغيّر تجربة الشاشة.
+
+إذا المستخدم قدّم لقطات أو مقاطع مرجعية ويريد مواصفات منها، استخدم visual-design-handoff.
 
 ## 1. افهم المطلوب قبل ما تسأل
 - التقط من الطلب والسياق المتاح: الهدف، المشاهد أو المستخدم، مكان العرض، وما ثبت سابقاً (اللغة، الهوية، المقاس، الأدوات والنطاق). لا تتظاهر بذاكرة أو وصول غير متوفرين، ولا تكرر سؤالاً جوابه موجود.
@@ -28,7 +30,7 @@ description: Before designing a visual artifact or implementing visible software
 - وكيل التصوّر: يسلّم موجزاً ومعاينة أو وصفاً أو برومبت مشهد، بلا ضغط على أدوات غير متاحة.
 - وكيل التنفيذ: يترجم المعاينة المعتمدة لمواصفات شاشة وتفاعل واضحة، ثم ينفّذ ويختبر فقط إذا مصرح له. يحتفظ بالحقوق، الخصوصية، اللغات والوصولية المهمة للمشروع.
 - وكيل المراجعة: يقارن الناتج بالموجز؛ لا يدّعي أنه رأى أو اختبر شيئاً لم يحصل.
-- ما تحتاج أي إضافة لقراءة هذه المهارة. استخدم الأدوات الموجودة فقط، ولا ترفع ملفات خاصة أو تنشر أو تصرف رصيد بلا إذن. إذا ما عندك أداة صور أو فيديو، سلّم وصفاً وبرومبت قابلاً للاستخدام. تحقّق من حدود ChatCut وخيارات الاشتراك قبل أي توليد أو تكلفة.
+- ما تحتاج أي إضافة لقراءة هذه المهارة. استخدم الأدوات الموجودة فقط، ولا ترفع ملفات خاصة أو تنشر أو تصرف رصيد بلا إذن. إذا ما عندك أداة صور أو فيديو، سلّم وصفاً وبرومبت قابلاً للاستخدام. تحقّق من حدود الأداة المختارة وخيارات الاشتراك قبل أي توليد أو تكلفة.
 
 ## أمثلة سريعة
 - «صمّم ستوري تشويقي»: إذا المنصة واضحة بس الاتجاه مو واضح، اسأل: «تريده تقني داكن لو ملاحظات دافية؟ برأيي الداكن أنسب إذا الهدف الفضول». بعدها اقترح أول كادر.

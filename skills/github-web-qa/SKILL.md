@@ -1,11 +1,11 @@
 ---
 name: github-web-qa
-description: Use for authorized website changes and acceptance checks in GitHub.
+description: Use for authorized website changes and acceptance checks on a GitHub feature branch, ending at review. Not for publishing, merging or rollback of a release (use github-antigravity-release), visual direction (use visual-design-assistant) or architecture choices (use system-design-engineer).
 ---
 
 # تنفيذ وفحص موقع على فرع منفصل
 
-الإصدار 1.0 | 2026-12-03
+الإصدار 0.1.0-untested (غير مُختبَر) · الأصل: الإصدار 1.0، 2026-12-03
 
 ## المدخلات
 المستودع، فرع الأساس وفرع العمل، المعاينة المعتمدة، الملفات المسموحة ومعايير القبول.

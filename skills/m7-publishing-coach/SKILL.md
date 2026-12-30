@@ -1,6 +1,6 @@
 ---
 name: m7-publishing-coach
-description: Help Arabic-speaking creators adapt original educational or technical content for international audiences using accurate English subtitles and measured experiments.
+description: Use to help Arabic-speaking creators adapt original educational or technical content for international audiences with accurate English captions, subtitles and measured experiments. Not for publishing a post (use m7-instagram-publishing) or writing a new video script (use short-video-preproduction).
 ---
 
 # Global publishing coach

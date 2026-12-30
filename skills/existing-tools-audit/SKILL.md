@@ -1,16 +1,16 @@
 ---
 name: existing-tools-audit
-description: Use for a read-only inventory of existing project tools, permissions, and subscription dependencies before implementation.
+description: Use for a read-only inventory of the tools, permissions and subscription dependencies a specific project task needs before implementation. Not for recommending a command or skill in the current AI interface (use ai-command-finder) or running the work (use terminal-first-workflow).
 ---
 
-# جرد أدوات العمل قبل تشغيل Codex
+# جرد أدوات العمل قبل التنفيذ
 
-الإصدار 1.0 | 2026-12-03
+الإصدار 0.1.0-untested (غير مُختبَر) · الأصل: الإصدار 1.0، 2026-12-03
 
 ## العمل
 1. ابدأ بالمهمة والمجلد المصرّح به. حدّد الأدوات اللي تحتاجها في هذه المهمة فقط. افصل الموجود محلياً عن المتاح في المتصفح وعن الحالة اللي ذكرها المستخدم بلا تحقق.
 2. إذا الطرفية متاحة، افحص وجود الأدوات الضرورية وإصداراتها للقراءة فقط (مثل `git --version` أو `node --version` إذا تخدم المشروع). لا تسجّل دخولاً تلقائياً ولا تقرأ أو تطبع أسراراً ولا تفحص ملفات المستخدم خارج النطاق.
-3. اكتب لكل أداة: الحاجة | متوفرة ومتحققة / ذُكرت ولم تُفحص / غير متاحة | دليل الفحص | بديل بلا تثبيت. ميّز بين وجود عميل Codex أو Claude Code وبين كونه مسجلاً أو مصرحاً له بالوصول.
+3. اكتب لكل أداة: الحاجة | متوفرة ومتحققة / ذُكرت ولم تُفحص / غير متاحة | دليل الفحص | بديل بلا تثبيت. ميّز بين وجود عميل وكيل برمجي (أي عميل) وبين كونه مسجلاً أو مصرحاً له بالوصول.
 4. اختَر أبسط مسار من الأدوات الموجودة. لو ناقص اتصال أو صلاحية، أعطِ خطة نصية أو اطلب الجزء المحدد فقط. لا تثبّت أو تشتري أو تستخدم رصيداً لمعالجة النقص بلا تفويض.
 5. لا تغيّر المشروع أثناء الجرد. سلّم القائمة مع فحص واحد قابل للتكرار لكل متطلب مهم، وأي عائق يمنع البدء.
 

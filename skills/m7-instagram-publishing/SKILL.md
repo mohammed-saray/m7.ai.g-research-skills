@@ -1,6 +1,6 @@
 ---
 name: m7-instagram-publishing
-description: Prepare, publish and verify approved Instagram photo Stories or ordered photo carousels for a user-selected account; not ads, videos or DMs.
+description: Use to prepare, publish and verify approved Instagram photo Stories or ordered photo carousels on a user-selected account. Not for captions, subtitles or growth experiments (use m7-publishing-coach), creating the images (use m7-ai-visual-production), ads, videos or DMs.
 ---
 
 # Authorized photo publishing

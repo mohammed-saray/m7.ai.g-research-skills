@@ -20,3 +20,8 @@
 ## Integrated module check, 2026-12-30
 - All 13 pinned public MIT repositories initialized on Windows; exact commit and four native skill paths verified. No upstream code invoked.
 - Hub validator clean; 34 unit fixtures: 33 passed, 1 Windows symlink creation skipped; no real model activation or cross-account installation asserted.
+
+## Module verification hardening, 2026-12-30
+- Linux, Python 3.13, Git 2.43: 68 unit tests passed, 0 skipped; validator clean; `hub.py verify` reported 13 pins, all pin-only (no upstream source initialized here).
+- Local throwaway repositories: a real submodule checkout with `core.autocrlf=true` and a linked worktree verified; an edited skill file was rejected.
+- Not run: these rules against the 13 real upstream checkouts, anything on Windows, a real junction, or any host activation.

@@ -19,6 +19,8 @@ Testing target: apply the fixtures both with and without the skill where practic
 
 Run `python -I -B tools/hub.py verify` in a Git clone to check exact Git index pins and any initialized source checkout. This is separate from core validation; initialized source trees are deliberately excluded from the hub privacy scan. The new tests check mismatches, external paths, duplicate modules and unexpected config entries. No upstream software is executed by the hub.
 
+`tests/test_hub.py` also calls the real `verify()` against temporary trees with simulated Git, and runs a few cases with real Git on a throwaway local repository. The junction case is simulated; no real Windows junction has been tested.
+
 ## Static checks versus activation
 
 | Level | What it shows | How |

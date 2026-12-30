@@ -10,7 +10,15 @@ python -I -B tools/hub.py show ai-handoff
 python -I -B tools/hub.py verify
 ````
 
-In a Git checkout of this hub, review .gitmodules, [registry.json](registry.json), source pin, and user approval before fetching a selected public source. Example: `git submodule update --init -- modules/sources/ai-handoff`. That downloads source only; it is not an installation. Then `python -I -B tools/hub.py verify` verifies the index and any initialized checkout. No credentials, dependency installations, network requests, or module commands are executed by hub.py. Do not use --remote (that changes the pinned source version). GitHub's Download ZIP is not a full submodule checkout.
+In a Git checkout of this hub, review .gitmodules, [registry.json](registry.json), source pin, and user approval before fetching a selected public source. Example: `git submodule update --init -- modules/sources/ai-handoff`. That downloads source only; it is not an installation. Then `python -I -B tools/hub.py verify` verifies the index and any initialized checkout (rules below). No credentials, dependency installations, network requests, or module commands are executed by hub.py. Do not use --remote (that changes the pinned source version). GitHub's Download ZIP is not a full submodule checkout.
+
+## What verify checks
+
+- An empty or missing module folder is reported as `pin only (source not verified)`: only the hub's Git link was checked.
+- Anything else must be a Git checkout (submodule or normal clone) whose root is that folder, with its Git data inside this workspace, `HEAD` and index equal to the pin, and files equal to the pinned tree. Line-ending-only differences in text files are accepted.
+- Modified, missing, staged, untracked and ignored files all fail, including caches left by running a module (for example `__pycache__`). Remove them after review; the hub deletes nothing.
+- Links and junctions below the hub root, tracked symlinks, extra entries in `modules/sources`, and any `.gitmodules` line other than a section header, `path` or `url` fail.
+- Run it before reading a module's `SKILL.md` or `LICENSE`, and again after anything may have changed. It trusts the local Git object database and does not contact upstream.
 
 ## Routing and practical examples
 

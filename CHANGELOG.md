@@ -1,5 +1,10 @@
 # Changelog
 
+## Module verification hardening (2026-12-30)
+- `hub.py verify` compares initialized checkouts with the pinned tree (no `git status` or filters) and rejects unverified, modified or extra content before reading a module's license or skills.
+- Empty module folders are reported as pin-only, not source-verified.
+- Rejects linked paths, extra source entries and any unexpected `.gitmodules` line; malformed registries give a message instead of a traceback.
+
 ## Module integration (2026-12-30)
 - Add 13 pinned original projects as Git submodules, including four native skill files.
 - Add offline module list/show/verify CLI, registry, safe usage examples and fixture tests.

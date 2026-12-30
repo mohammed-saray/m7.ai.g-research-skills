@@ -1,11 +1,11 @@
 ---
 name: guided-learning
-description: Use when tutoring a beginner in a technical topic from supplied material.
+description: Use when tutoring a learner live, one concept and one question at a time, from material they supply. Not for authoring a reusable bilingual coding lesson or quiz artifact (use interactive-coding-lesson) or making a handwriting tracing sheet (use dotted-trace-worksheet).
 ---
 
 # التدريس التفاعلي خطوة بخطوة
 
-الإصدار 1.0 | 2026-12-03
+الإصدار 0.1.0-untested (غير مُختبَر) · الأصل: الإصدار 1.0، 2026-12-03
 
 ## المدخلات
 المادة المصرّح باستخدامها، مستوى المتعلم، الهدف والوقت المتاح.

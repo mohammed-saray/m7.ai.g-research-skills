@@ -1,6 +1,6 @@
 ---
 name: dotted-trace-worksheet
-description: Turn an approved document into a print-ready trace-over PDF with dotted writing, equations, and diagrams.
+description: Use when turning an approved document into a print-ready PDF with dotted writing, equations and diagrams to trace by hand. Not for teaching the material (use guided-learning) or designing a new visual from scratch (use visual-design-assistant).
 ---
 
 # مهارة التنقيط للتتبّع بالقلم | Dotted Trace Worksheet

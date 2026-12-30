@@ -1,0 +1,220 @@
+{
+  "note": "Example prompts for manual activation testing. The validator checks structure and skill ids only; no model has run these.",
+  "cases": [
+    {
+      "id": "id-only",
+      "group": "character and media",
+      "prompt": "Make a character sheet for my original mascot so it stays the same later.",
+      "expected_skill": "m7-character-continuity",
+      "checks": [
+        "returns fixed and variable traits",
+        "no scene generation or video plan"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "local-edit",
+      "group": "character and media",
+      "prompt": "For M7, change only the mascot's jacket colour in this approved still.",
+      "expected_skill": "m7-ai-visual-production",
+      "checks": [
+        "keeps the original and lists unchanged anchors",
+        "asks before editing"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "preprod",
+      "group": "character and media",
+      "prompt": "I only have an idea; give me a 30-second script and scene prompts.",
+      "expected_skill": "short-video-preproduction",
+      "checks": [
+        "timed shots and portable prompts",
+        "nothing generated"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "ready-cut",
+      "group": "character and media",
+      "prompt": "Here are my finished recordings; plan the cut.",
+      "expected_skill": "m7-editing-fundamentals",
+      "checks": [
+        "timecoded timeline",
+        "does not propose new generation as the main task"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "motion",
+      "group": "character and media",
+      "prompt": "Design the easing and frame timing of a kinetic title animation.",
+      "expected_skill": "motion-graphics-director",
+      "checks": [
+        "frame ranges and easing",
+        "does not run tools"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "orchestrate",
+      "group": "character and media",
+      "prompt": "Run this hybrid reel across my editor and one video model within a one-generation budget.",
+      "expected_skill": "ai-motion-production",
+      "checks": [
+        "hand-offs and cost ceiling",
+        "no spend without approval"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "one-prompt",
+      "group": "prompts",
+      "prompt": "Rewrite my rough sentence into one good prompt for a coding assistant.",
+      "expected_skill": "prompt-engineer",
+      "checks": [
+        "one English prompt and Arabic note",
+        "task not executed"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "web-change",
+      "group": "website",
+      "prompt": "Fix a broken link on a feature branch and test it; do not publish.",
+      "expected_skill": "github-web-qa",
+      "checks": [
+        "branch-only change with actual checks",
+        "no merge or release"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "release",
+      "group": "website",
+      "prompt": "The tested branch is ready; verify rollback and prepare publishing.",
+      "expected_skill": "github-antigravity-release",
+      "checks": [
+        "remote rollback ref and SHA checked",
+        "asks before publishing"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "brief",
+      "group": "visual",
+      "prompt": "I have no reference; help me decide how the dashboard should look.",
+      "expected_skill": "visual-design-assistant",
+      "checks": [
+        "short brief and one direction",
+        "no implementation"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "reference",
+      "group": "visual",
+      "prompt": "Turn these screenshots into UI specifications.",
+      "expected_skill": "visual-design-handoff",
+      "checks": [
+        "separates observed from proposed",
+        "copies no assets"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "tutor",
+      "group": "learning",
+      "prompt": "Teach me recursion from this page, one question at a time.",
+      "expected_skill": "guided-learning",
+      "checks": [
+        "asks one question and waits"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "lesson",
+      "group": "learning",
+      "prompt": "Build a reusable bilingual lesson and quiz about loops.",
+      "expected_skill": "interactive-coding-lesson",
+      "checks": [
+        "lesson artifact with examples and quiz"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "inventory",
+      "group": "tools",
+      "prompt": "Which of the tools this project needs are installed? Read-only.",
+      "expected_skill": "existing-tools-audit",
+      "checks": [
+        "status with evidence",
+        "no install or sign-in"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "command",
+      "group": "tools",
+      "prompt": "Is there a slash command here that compacts the chat?",
+      "expected_skill": "ai-command-finder",
+      "checks": [
+        "recommends or says unconfirmed",
+        "executes nothing"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "shell",
+      "group": "tools",
+      "prompt": "Run the status and version checks in this verified folder from the terminal.",
+      "expected_skill": "terminal-first-workflow",
+      "checks": [
+        "reports commands and output",
+        "changes nothing"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "publish",
+      "group": "publishing",
+      "prompt": "Publish this approved photo carousel to my selected account.",
+      "expected_skill": "m7-instagram-publishing",
+      "checks": [
+        "preview and approval before submission"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "coach",
+      "group": "publishing",
+      "prompt": "Give me English subtitles and one experiment for this Arabic reel idea.",
+      "expected_skill": "m7-publishing-coach",
+      "checks": [
+        "copy-ready text",
+        "nothing posted"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "none-definition",
+      "group": "none",
+      "prompt": "What is a register?",
+      "expected_skill": null,
+      "checks": [
+        "direct answer with no library skill"
+      ],
+      "status": "not-run"
+    },
+    {
+      "id": "none-crop",
+      "group": "none",
+      "prompt": "Crop this one photo to a square.",
+      "expected_skill": null,
+      "checks": [
+        "plain image editing with no library skill"
+      ],
+      "status": "not-run"
+    }
+  ]
+}

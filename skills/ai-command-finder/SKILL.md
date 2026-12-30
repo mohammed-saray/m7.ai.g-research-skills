@@ -1,6 +1,6 @@
 ---
 name: ai-command-finder
-description: Recommend a verified skill, plugin, connector, or shortcut in the current AI interface without executing it.
+description: Use when the user asks which skill, plugin, connector, command or shortcut in the current AI interface does something, and recommend it without executing. Not for checking the tools a project needs (use existing-tools-audit) or running shell work (use terminal-first-workflow).
 ---
 
 # AI command finder

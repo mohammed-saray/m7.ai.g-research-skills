@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased: review candidate (2026-12-30)
+- 18 adapted skills: added "Not for" boundaries that name exact skill ids, to reduce overlapping triggers.
+- Their versions change from 1.0.0-public to 0.1.0-untested in catalog, README and skill headers. The earlier labels overstated testing; source editions remain noted in headers as provenance.
+- Replaced fixed model and editor assignments with conditional, capability-based wording. Added POSIX `command -v`, the bilingual Work Location & Files heading and an Arabic typo fix.
+- Added docs/USAGE.md, tools/validate.py, unit tests, routing example prompts and near-miss fixtures.
+- Marked Duet and Skydive as optional, untested adapters.
+- The four v0.1.0 skills and their references are unchanged.
+
 ## 0.1.0 (initial release candidate)
 - Four instruction-only skills with on-demand references and explicit trigger boundaries.
 - Correct dimensional capacity estimates, bounded budgets, source/approval handling, scoped tool selection, read-only verification and backup/rollback.

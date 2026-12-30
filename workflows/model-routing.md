@@ -5,7 +5,7 @@ Choose an appropriate level of effort rather than a permanent model assignment. 
 - Standard: implementation in a known bounded workspace, visual planning, ordinary testing and review.
 - Deep: architecture tradeoffs, ambiguous requirements, difficult debugging or high-impact review. Require evidence and explicit non-goals.
 - Escalate only when a smaller effort cannot meet the acceptance criteria; track budget/time, stop when enough evidence exists, and avoid idle polling with repeated model calls.
-- Typical roles: Gemini research/source triangulation, ChatGPT coordination and creative synthesis, Codex implementation and tests, Claude independent critique, Antigravity prototyping/design when accessible, Skydive narrow UI inventory or authorized controls. Roles are examples, not claims of superior performance or automatic integrations.
+- Typical roles: Gemini research/source triangulation, ChatGPT coordination and creative synthesis, Codex implementation and tests, Claude independent critique, Antigravity prototyping/design when accessible, Skydive (optional, untested) narrow UI inventory or authorized controls. Roles are conditional examples, not claims of superior performance or automatic integrations.
 - Never run separate models concurrently on a shared file; independent research or review may be parallel. Verify permissions, workspace, output and next handoff.
 
 ## Test fixtures (not executed)

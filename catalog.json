@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "project": "M7 AI.G Research Skills",
+  "license": "MIT",
+  "release_status": "review-candidate",
+  "skills": [
+    {
+      "name": "system-design-engineer",
+      "path": "skills/system-design-engineer/SKILL.md",
+      "version": "0.1.0",
+      "type": "original",
+      "verification": "Prior release: text-only acceptance checks; actual discovery verified on supported surfaces at release time. Not revalidated by this expansion.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "system-design-review",
+      "path": "skills/system-design-review/SKILL.md",
+      "version": "0.1.0",
+      "type": "original",
+      "verification": "Prior release: text-only acceptance checks; actual discovery verified on supported surfaces at release time. Not revalidated by this expansion.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "motion-graphics-director",
+      "path": "skills/motion-graphics-director/SKILL.md",
+      "version": "0.1.0",
+      "type": "original",
+      "verification": "Prior release: text-only acceptance checks; actual discovery verified on supported surfaces at release time. Not revalidated by this expansion.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "ai-motion-production",
+      "path": "skills/ai-motion-production/SKILL.md",
+      "version": "0.1.0",
+      "type": "original",
+      "verification": "Prior release: text-only acceptance checks; actual discovery verified on supported surfaces at release time. Not revalidated by this expansion.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "m7-ai-visual-production",
+      "path": "skills/m7-ai-visual-production/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "m7-editing-fundamentals",
+      "path": "skills/m7-editing-fundamentals/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "dotted-trace-worksheet",
+      "path": "skills/dotted-trace-worksheet/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "m7-character-continuity",
+      "path": "skills/m7-character-continuity/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "prompt-engineer",
+      "path": "skills/prompt-engineer/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "visual-design-assistant",
+      "path": "skills/visual-design-assistant/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "existing-tools-audit",
+      "path": "skills/existing-tools-audit/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "visual-design-handoff",
+      "path": "skills/visual-design-handoff/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "short-video-preproduction",
+      "path": "skills/short-video-preproduction/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "interactive-coding-lesson",
+      "path": "skills/interactive-coding-lesson/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "guided-learning",
+      "path": "skills/guided-learning/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "multi-agent-workflow",
+      "path": "skills/multi-agent-workflow/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "github-web-qa",
+      "path": "skills/github-web-qa/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "ai-command-finder",
+      "path": "skills/ai-command-finder/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "terminal-first-workflow",
+      "path": "skills/terminal-first-workflow/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "github-antigravity-release",
+      "path": "skills/github-antigravity-release/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "m7-instagram-publishing",
+      "path": "skills/m7-instagram-publishing/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    },
+    {
+      "name": "m7-publishing-coach",
+      "path": "skills/m7-publishing-coach/SKILL.md",
+      "version": "0.1.0-untested",
+      "type": "original-adapted",
+      "verification": "Normalized from original skill archives; static structure checked; behavior and platform activation not tested.",
+      "license": "MIT",
+      "author": "Mohammed Al-Saray"
+    }
+  ],
+  "canonical_tools": "references/original-projects.md",
+  "platforms": "platforms/README.md",
+  "workflows": "workflows/"
+}
